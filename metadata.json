@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Crazy Delight — Bakal",
+  "description": "Mobile-first Zomato-style online food ordering app and live admin panel for Cafe Crazy Delight (कैफे क्रेजी डिलाईट), Bakal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
